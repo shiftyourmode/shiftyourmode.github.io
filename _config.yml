@@ -1,0 +1,8 @@
+title: "shiftyourmode"
+description: "shiftyourmode official site"
+lang: en
+url: "https://shiftyourmode.com"
+baseurl: ""
+
+plugins:
+  - jekyll-seo-tag
